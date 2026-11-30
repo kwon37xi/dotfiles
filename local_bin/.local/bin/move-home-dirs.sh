@@ -1,5 +1,5 @@
 #!/bin/bash
-# $HOME 의 기본 디렉토리들(Downloads, Documents,Music,Pictures,Public,Templates,Videos)을 다른 파티션으로 옮긴다.
+# $HOME 의 기본 디렉토리들(Downloads, Documents,Music,Pictures,Public,Templates,Videos,Projects)을 다른 파티션으로 옮긴다.
 # 다른 파티션에 현재 사용자의 권한이 존재해야 한다.
 # move-home-dirs.sh /target/home
 
@@ -16,7 +16,7 @@ then
     exit 1
 fi
 
-for home_dir in Downloads Documents Music Pictures Public Templates Videos
+for home_dir in Downloads Documents Music Pictures Public Templates Videos Projects
 do
     echo "# 홈 디렉토리 이동 시작 - $HOME/$homedir -> $target_dir/$home_dir"
 
