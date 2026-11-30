@@ -66,6 +66,15 @@ sudo apt install make gcc perl
 ~/.local/bin/move-home-dirs.sh /mnt/data
 ```
 
+### docker-rootless data-root 변경
+docker `data-root` 기본 경로는 `~/.local/share/docker` 인데 사용하는 이미지가 너무 클 경우 디스크가 부족할 수 있다.
+
+이 데이터를 별도 disk로 옮기고자 한다면 다음 명령을 사용한다.
+
+```
+change-docker-data-root.sh /new/path/docker-data-root
+```
+
 ### 백업 복구
 ```
 # home-backups.tar.gz 파일이 있는 디렉토리로 이동
