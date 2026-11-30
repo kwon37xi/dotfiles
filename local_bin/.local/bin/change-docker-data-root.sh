@@ -62,3 +62,4 @@ systemctl --user start docker
 
 CURRENT_ROOT=$(docker info -f '{{.DockerRootDir}}')
 echo "완료! 현재 설정된 Docker Root Dir: $CURRENT_ROOT"
+echo "정상 작동을 확인하면 $BACKUP_DIR 을 삭제해도 됩니다."
