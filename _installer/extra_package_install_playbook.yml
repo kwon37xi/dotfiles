@@ -124,6 +124,14 @@
   until: astral_uv_package_installed is not failed
   retries: 3
   delay: 10
+- name: pinta
+  become: yes
+  community.general.snap:
+    name: pinta
+    state: present
+  register: pinta_package_installed
+  until: pinta_package_installed is not failed
+  retries: 3
 - name: tldr
   become: yes
   community.general.snap:
