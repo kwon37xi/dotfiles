@@ -6,5 +6,6 @@ Exec=/home/kwon37xi/.local/bin/gnome-dnd-monitor.sh
 Comment=Gnome Do Not Disturb monitor and sync with apps
 Type=Application
 Terminal=false
-X-GNOME-Autostart-enabled=true
+# 이 shell script는 과거 버전 GNOME의 버그때문에 만든 것인데 더이상 버그가 없어보여서 일단 disable
+X-GNOME-Autostart-enabled=false
 X-GNOME-Autostart-Delay=0

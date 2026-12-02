@@ -1,4 +1,5 @@
 #!/bin/bash
+# 이 shell script는 과거 버전 GNOME의 버그때문에 만든 것인데 더이상 버그가 없어보여서 일단 autostart에서 disable함.
 function change_app_notification() {
     APPS=( $(dconf list "/org/gnome/desktop/notifications/application/") )
     declare -p APPS
