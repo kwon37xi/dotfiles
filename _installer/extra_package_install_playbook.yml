@@ -114,6 +114,16 @@
   until: otpclient_package_installed is not failed
   retries: 3
   delay: 10
+- name: gradia
+  become: yes
+  community.general.snap:
+    name: gradia
+    classic: true
+    state: present
+  register: gradia_package_installed
+  until: gradia_package_installed is not failed
+  retries: 3
+  delay: 10
 - name: astral-uv
   become: yes
   community.general.snap:
