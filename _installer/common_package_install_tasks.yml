@@ -75,7 +75,6 @@
       - transmission-gtk
       - intel-gpu-tools
       - nvtop
-      - ksnip # for image/screenshot annotation
       - adb # for android development and scrcpy
       - poppler-utils # pdf utils
       - wayland-utils
